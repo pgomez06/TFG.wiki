@@ -1,0 +1,2 @@
+Este es el TFG desarrollado por Pablo Gómez. Hay algunos archivos que no se pueden subir porque superan el límite de 25MB de GitHub que son necesarios para el desarrollo.
+[Límite Municipios España](https://opendata.esri.es/datasets/ComunidadSIG::municipios-ign/about) IMPORTANTE: DESCARGAR EL ARCHIVO GEOJSON
