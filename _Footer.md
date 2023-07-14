@@ -6,3 +6,6 @@ Routers_passwords : https://www.wifi-libre.com/t/listado-de-routers-suministrado
 Renta_media : https://www.ine.es/index.htm 
 Resultados electorales 2019: https://www.comunidad.madrid/gobierno/datos-abiertos
 
+El resto de datos que se han obtenido se dejan en el siguiente enlace: [https://zenodo.org/record/8147391](https://zenodo.org/record/8147391)
+
+
